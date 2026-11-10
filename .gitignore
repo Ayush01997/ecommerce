@@ -1,0 +1,22 @@
+# Python
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.ipynb_checkpoints/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Java
+**/target/
+**/build/
+
+# IDE files
+**/.idea/
+**/.DS_Store
+
+# Logs
+**/*.log
